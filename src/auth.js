@@ -16,8 +16,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
   },
 
   pages: { // Custom pages for authentication
-    login: "/auth/login", // Custom login page
-    signIn: "/auth/signin", // Custom sign-in page
+    signIn: "/signin", // Custom sign-in page
     signOut: "/auth/signout", // Custom sign-out page
     error: "/auth/error", // Error page URL (optional)
   },

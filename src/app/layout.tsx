@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-
-import AuthGuard from "./AuthGuard";
+import './globals.css'
+import './tailwind.css'
+import AuthGuard from "../components/AuthGuard";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,9 +31,7 @@ export default function RootLayout({
     >
 
       <body className="min-h-full flex flex-col">
-        <AuthGuard>
           {children}
-        </AuthGuard>
       </body>
 
     </html>
