@@ -93,18 +93,13 @@ export default function Register() {
           <div className="md:block hidden w-1/2">
             <img
               className="rounded-2xl max-h-[1600px]"
-              src="img2.png"
+              src="imgOut.png"
               alt="register illustration"
             />
           </div>
         </div>
       </section>
 
-      <img
-        className="absolute left-0 bottom-0 w-[550px] h-[550px] pointer-events-none transform-1"
-        src="a1.avif"
-        alt=""
-      />
     </motion.div>
   );
 }
